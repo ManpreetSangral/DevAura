@@ -1,0 +1,54 @@
+/*
+Theme Name: Hello Elementor Child
+Theme URI: https://example.com
+Description: Child theme for Hello Elementor
+Author: Manpreet
+Author URI: https://example.com
+Template: hello-elementor
+Version: 1.0.0
+*/
+
+/* Add your custom CSS below */
+.preloader {
+	background-color: #fafafa;
+	bottom: 0;
+	left: 0;
+	position: fixed;
+	right: 0;
+	top: 0;
+	z-index: 2147483647;
+	width: 100%;
+	height: 100%;
+}
+
+.status {
+	background-position: center center;
+	background-repeat: no-repeat;
+	height: auto;
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	-webkit-transform: translate(-50%, -50%);
+	-ms-transform: translate(-50%, -50%);
+	-moz-transform: translate(-50%, -50%);
+	-o-transform: translate(-50%, -50%);
+}
+
+.port_sidebar_wrapper {
+    width: 120px;
+    text-align: center;
+    background: white;
+    position: fixed;
+    left: 0;
+    height: 100%;
+    box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.1);
+    z-index: 2;
+    -webkit-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+    -ms-transition: all 0.3s;
+    -o-transition: all 0.3s;
+    transition: all 0.3s;
+    overflow-Y: auto;
+    overflow-X: hidden;
+}
